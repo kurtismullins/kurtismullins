@@ -6,12 +6,7 @@ I live on a small homestead in Maine, train Brazilian jiu-jitsu, and tinker with
 
 ### Elsewhere
 
-[Website](https://www.kurtismullins.com) ·
-[Notes](https://www.kurtismullins.com/notes/) ·
-[Photos](https://www.kurtismullins.com/photos/) ·
-[Bookmarks](https://www.kurtismullins.com/bookmarks/) ·
-[Everything I'm into](https://www.kurtismullins.com/interests/) ·
-[What I'm up to now](https://www.kurtismullins.com/now/)
+[Website](https://www.kurtismullins.com) · [Notes](https://www.kurtismullins.com/notes/) · [Photos](https://www.kurtismullins.com/photos/) · [Bookmarks](https://www.kurtismullins.com/bookmarks/) · [Everything I'm into](https://www.kurtismullins.com/interests/) · [What I'm up to now](https://www.kurtismullins.com/now/)
 
 ### Professional contributions
 
