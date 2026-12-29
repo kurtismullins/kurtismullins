@@ -12,6 +12,7 @@ SCALE = 3
 SCANLINE = 0.86
 BANNER = (400, 150)
 TILE = (144, 108)
+GUTTER = {"home": "right", "tinkering": "left", "camera": "left"}  # clear space beside the text
 PICTURES = [  # output, photo, crop, size, palette from dark to light
     ("banner-light", "DSC01330", (0, 295, 2000, 1045), BANNER, "2a1c16 5a3a28 8a4726 c07a45 e2b27a f7ead0"),
     ("banner-dark", "DSC01330", (0, 295, 2000, 1045), BANNER, "0f1626 1e2740 35456b 6c7fa3 c9c3b0 f5dfa8"),
@@ -41,5 +42,13 @@ for name, source, crop, size, colours in PICTURES:
     pixels = palette[np.clip(steps, 0, len(palette) - 1).astype(int)]
     pixels = pixels.repeat(SCALE, 0).repeat(SCALE, 1)
     pixels[SCALE - 1 :: SCALE] *= SCANLINE
-    Image.fromarray(pixels.astype("uint8")).quantize(64, dither=Image.NONE).save(f"{name}.png", optimize=True)
+    picture = Image.fromarray(pixels.astype("uint8"))
+    if name in GUTTER:
+        gap = 48
+        page = Image.new("RGBA", (picture.width + gap, picture.height))
+        page.paste(picture, (gap if GUTTER[name] == "left" else 0, 0))
+        picture = page.quantize(64, method=Image.FASTOCTREE, dither=Image.NONE)
+    else:
+        picture = picture.quantize(64, dither=Image.NONE)
+    picture.save(f"{name}.png", optimize=True)
     print("wrote", name)
