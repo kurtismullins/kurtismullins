@@ -15,7 +15,9 @@ I live on a small homestead in Maine. I write backend code for a living and get 
 
 Indie game development is how I got into this. My early Linux days were an old Red Hat CD from a local computer store in Ohio, and a Slackware CD that a random stranger mailed to me.
 
-Now I'm getting back into computer science and [building languages](https://github.com/kurtismullins/crafting-interpreters). I can never decide if I'm a Lisp person, a C person or a whatever-has-the-coolest-type-system person. I can't stick with Emacs or Vim either.
+I got my computer science degree from Wright State in 2011. Many years later, I'm going back to the fundamentals, like [how programming languages work](https://github.com/kurtismullins/crafting-interpreters).
+
+I can never decide if I'm a Lisp person, a C person or a whatever-has-the-coolest-type-system person. Same with Emacs and Vim. I like them both for different reasons, so I bounce between them.
 
 I'm into [electronics](https://github.com/kurtismullins/microcontroller-experiments) too, but only enough to build sensors and other cool little maker things.
 
