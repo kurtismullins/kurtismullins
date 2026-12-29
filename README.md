@@ -3,26 +3,49 @@
   <img alt="A light bulb hanging from a wire in winter, with snow on its socket. My photo, dithered to six colors." src="assets/banner-light.png" width="100%">
 </picture>
 
-Hi! I tinker with more things than I'll ever finish. When I'm not writing backend code, you might find me:
+<h2 align="center">Hi, I'm Kurtis</h2>
 
-- 🥋 **On the mat:** BJJ purple belt since 2021, No Gi since 2014
-- 🌲 **On the homestead:** small, and always mid-project
-- 🛠️ **In the homelab:** learning as I go
-- 🎮 **Playing with ideas:** game mechanics, old computers, and Rust for fun
-- 📷 **Behind a camera:** Maine, mostly
+<p align="center">
+  I write backend code, train Brazilian jiu-jitsu, and tinker with more things than I'll ever finish.<br>
+  <sub>Purple belt since 2021 · No Gi since 2014 · Maine</sub>
+</p>
 
-### Elsewhere
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.kurtismullins.com/interests/"><img src="assets/home.png" alt="Weathered red barn doors, dithered" width="100%"></a>
+      <h3>At home</h3>
+      A small homestead that is always mid-project, plus a homelab where I learn as I go.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.kurtismullins.com/notes/"><img src="assets/tinkering.png" alt="A glass globe with snow inside, hanging from a branch, dithered" width="100%"></a>
+      <h3>Tinkering</h3>
+      Game mechanics, old computers, microcontrollers, and Rust for fun.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.kurtismullins.com/photos/"><img src="assets/camera.png" alt="Dried flower stalks dusted with snow, dithered" width="100%"></a>
+      <h3>Behind a camera</h3>
+      Maine, mostly. The pictures on this page started as my photos.
+    </td>
+  </tr>
+</table>
 
-[Website](https://www.kurtismullins.com) · [Notes](https://www.kurtismullins.com/notes/) · [Photos](https://www.kurtismullins.com/photos/) · [Bookmarks](https://www.kurtismullins.com/bookmarks/) · [Everything I'm into](https://www.kurtismullins.com/interests/) · [What I'm up to now](https://www.kurtismullins.com/now/)
-
-### Professional contributions
-
-Open source I worked on in past jobs:
-
-- [Quay](https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), a container registry
-- [Quay Operator](https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), which runs Quay on Kubernetes
-- [SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), a database for multiplayer games
-
-### Community
-
-I used to hang around the Django message board and Stack Overflow. I miss that kind of thing and want to do more of it again.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Professional contributions</h3>
+      Open source from past jobs:
+      <ul>
+        <li><a href="https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">Quay</a>, a container registry</li>
+        <li><a href="https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">Quay Operator</a>, which runs Quay on Kubernetes</li>
+        <li><a href="https://github.com/clockworklabs/SpacetimeDB/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">SpacetimeDB</a>, a database for multiplayer games</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Come say hi</h3>
+      I used to hang around the Django message board and Stack Overflow. I miss that kind of thing and want to do more of it again.
+      <br><br>
+      <a href="https://www.kurtismullins.com">Website</a> · <a href="https://www.kurtismullins.com/notes/">Notes</a> · <a href="https://www.kurtismullins.com/bookmarks/">Bookmarks</a> · <a href="https://www.kurtismullins.com/now/">Now</a>
+    </td>
+  </tr>
+</table>
