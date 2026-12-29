@@ -14,7 +14,7 @@
   <tr>
     <td width="33%" valign="top">
       <a href="https://www.kurtismullins.com/interests/"><img src="assets/home.png" alt="Weathered red barn doors, dithered" width="100%"></a>
-      <h3>At home</h3>
+      <h3>Home</h3>
       A small homestead that is always mid-project, plus a homelab where I learn as I go.
     </td>
     <td width="33%" valign="top">
@@ -24,19 +24,18 @@
     </td>
     <td width="33%" valign="top">
       <a href="https://www.kurtismullins.com/photos/"><img src="assets/camera.png" alt="Dried flower stalks dusted with snow, dithered" width="100%"></a>
-      <h3>Behind a camera</h3>
+      <h3>Photography</h3>
       Maine, mostly. The pictures on this page started as my photos.
     </td>
   </tr>
 </table>
 
-<h2 align="center">What I know, and what I'm figuring out</h2>
+<h2 align="center">Interests</h2>
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>Done it for a living</h3>
-      <sub>Paid work, over many years</sub>
+      <h3>Experienced</h3>
       <ul>
         <li>Python backends and APIs</li>
         <li>Go services</li>
@@ -46,8 +45,7 @@
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>Hands dirty</h3>
-      <sub>Doing it, still learning</sub>
+      <h3>Learning</h3>
       <ul>
         <li>Rust</li>
         <li>Rebuilding my house while living in it</li>
@@ -57,8 +55,7 @@
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3>Want to learn</h3>
-      <sub>Curious, not claiming anything</sub>
+      <h3>Curious</h3>
       <ul>
         <li>Building programming languages. I started <em>Crafting Interpreters</em></li>
         <li>C, operating systems and low-level work</li>
@@ -75,8 +72,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Professional contributions</h3>
-      Open source from past jobs:
+      <h3>Professional</h3>
+      Open source contributions from past jobs:
       <ul>
         <li><a href="https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">Quay</a>, a container registry</li>
         <li><a href="https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">Quay Operator</a>, which runs Quay on Kubernetes</li>
@@ -84,7 +81,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>Come say hi</h3>
+      <h3>Community</h3>
       I used to hang around the Django message board and Stack Overflow. I miss that kind of thing and want to do more of it again.
       <br><br>
       <a href="https://www.kurtismullins.com">Website</a> · <a href="https://www.kurtismullins.com/notes/">Notes</a> · <a href="https://www.kurtismullins.com/bookmarks/">Bookmarks</a> · <a href="https://www.kurtismullins.com/now/">Now</a>
