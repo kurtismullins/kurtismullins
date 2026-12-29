@@ -73,7 +73,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>Professional</h3>
-      Open source contributions from past jobs:
+      <p>Open source contributions from past jobs:</p>
       <ul>
         <li><a href="https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">Quay</a>, a container registry</li>
         <li><a href="https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged">Quay Operator</a>, which runs Quay on Kubernetes</li>
