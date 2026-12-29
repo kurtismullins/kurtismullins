@@ -1,8 +1,22 @@
 # Hi, I'm Kurtis 👋
 
-I live on a small homestead in Maine, train Brazilian jiu-jitsu, and tinker with more things than I'll ever finish.
+```text
+  .---------.
+  | >_      |   kurtis@maine
+  '---------'   ------------
+ /:::::::::::\
 
-**Around here you might find:** homelab experiments, game mechanics, small interpreters, microcontrollers, and old computers with a story. I have a soft spot for OpenBSD and AmigaOS.
+Mat       BJJ purple belt since 2021
+          No Gi since 2014
+Home      small homestead, mid-project
+Lab       homelab, learning as I go
+Code      mostly backend, Rust for fun
+Play      game mechanics, old computers
+Camera    Maine, mostly
+Wishlist  an Amiga (someday)
+```
+
+I tinker with more things than I'll ever finish.
 
 ### Elsewhere
 
