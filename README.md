@@ -46,6 +46,8 @@
       I used to hang around the Django message board and Stack Overflow. I miss that kind of thing and want to do more of it again.
       <br><br>
       <a href="https://www.kurtismullins.com">Website</a> · <a href="https://www.kurtismullins.com/notes/">Notes</a> · <a href="https://www.kurtismullins.com/bookmarks/">Bookmarks</a> · <a href="https://www.kurtismullins.com/now/">Now</a>
+      <br>
+      <a href="https://mastodon.social/@treefifty">Mastodon</a> · <a href="https://instagram.com/theotherkurtis">Instagram</a> · <a href="https://linkedin.com/in/kurtismullins">LinkedIn</a> · <a href="mailto:hello@kurtismullins.com">Email</a> · <a href="https://www.kurtismullins.com/atom.xml">Feed</a>
     </td>
   </tr>
 </table>
