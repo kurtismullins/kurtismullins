@@ -1,22 +1,15 @@
-# Hi, I'm Kurtis 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Kurtis Mullins. Backend engineer and lifelong tinkerer in Maine. A small cabin among pine trees." src="assets/banner-light.svg" width="100%">
+</picture>
 
-```text
-  .---------.
-  | >_      |   kurtis@maine
-  '---------'   ------------
- /:::::::::::\
+Hi! I tinker with more things than I'll ever finish. When I'm not writing backend code, you might find me:
 
-Mat       BJJ purple belt since 2021
-          No Gi since 2014
-Home      small homestead, mid-project
-Lab       homelab, learning as I go
-Code      mostly backend, Rust for fun
-Play      game mechanics, old computers
-Camera    Maine, mostly
-Wishlist  an Amiga (someday)
-```
-
-I tinker with more things than I'll ever finish.
+- 🥋 **On the mat:** BJJ purple belt since 2021, No Gi since 2014
+- 🌲 **On the homestead:** small, and always mid-project
+- 🛠️ **In the homelab:** learning as I go
+- 🎮 **Playing with ideas:** game mechanics, old computers, and Rust for fun
+- 📷 **Behind a camera:** Maine, mostly
 
 ### Elsewhere
 
