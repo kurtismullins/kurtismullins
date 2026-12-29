@@ -31,7 +31,7 @@ I'm into [electronics](https://github.com/kurtismullins/microcontroller-experime
 
 I'm rebuilding my house while living in it. It has solar. I want to harvest rainwater, grow more food and put sensors in the garden.
 
-There's a homelab too. I run it with a lot of help from AI.
+There's a homelab too. I'm still trying to figure out how I feel about AI ethically, so I'm experimenting with it there and learning how to use it safely.
 
 <br clear="all"><br>
 
@@ -48,6 +48,10 @@ BJJ (purple belt since 2021, No Gi since 2014), [photography](https://www.kurtis
 In the olden days it was IRC, forums, [django-users](https://www.mail-archive.com/search?l=django-users%40googlegroups.com&q=from%3A%22Kurtis+Mullins%22) and [Stack Overflow](https://stackoverflow.com/users/485900/kurtis). Now it's random Slack and Discord communities, and I'm still looking for my people.
 
 Unfortunately I'm terrible at keeping up unless I get a notification, and they're all turned off on my phone.
+
+I'm looking for freelance work and projects. If you have something in mind, [send me an email](mailto:hello@kurtismullins.com).
+
+I'd also like to help out on open source projects. If yours could use a hand and it's close to anything on this page, please let me know!
 
 [Website](https://www.kurtismullins.com) · [Mastodon](https://mastodon.social/@treefifty) · [Instagram](https://instagram.com/theotherkurtis) · [LinkedIn](https://linkedin.com/in/kurtismullins) · [Email](mailto:hello@kurtismullins.com)
 
