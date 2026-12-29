@@ -15,7 +15,9 @@ I live on a small homestead in Maine. I write backend code for a living and get 
 
 Indie game development is how I got into this. My early Linux days were an old Red Hat CD from a local computer store in Ohio, and a Slackware CD that a random stranger mailed to me.
 
-I got my computer science degree from Wright State in 2011. Many years later, I'm going back to the fundamentals, like [how programming languages work](https://github.com/kurtismullins/crafting-interpreters).
+When I was 17 I wanted to go to Full Sail University in Florida, but I couldn't afford it. So I moved back to Ohio and went to community college instead, which is where I took my first real programming class (Java). I got my computer science degree from Wright State in 2011.
+
+Many years later, I'm going back to the fundamentals, like [how programming languages work](https://github.com/kurtismullins/crafting-interpreters).
 
 I can never decide if I'm a Lisp person, a C person or a whatever-has-the-coolest-type-system person. Same with Emacs and Vim. I like them both for different reasons, so I bounce between them.
 
