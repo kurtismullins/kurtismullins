@@ -5,36 +5,46 @@
 
 ### Hi, I'm Kurtis.
 
-I'm a backend engineer in Maine. I've worked on [Quay](https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), the [Quay Operator](https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged) and [SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged).
+I live on a small homestead in Maine. I write backend code for a living and get distracted by pretty much everything else.
 
 <br>
 
-<a href="https://github.com/kurtismullins/crafting-interpreters"><img align="right" width="32%" src="assets/tinkering.png" alt="A glass globe with snow inside, hanging from a branch"></a>
+<a href="https://www.kurtismullins.com/interests/"><img align="right" width="36%" src="assets/tinkering.png" alt="A glass globe with snow inside, hanging from a branch"></a>
 
-### Roots
+### Programming Roots
 
-I'm getting back into computer science and systems languages like C, C++, Zig and Rust. I started [Crafting Interpreters](https://github.com/kurtismullins/crafting-interpreters) and played with [microcontrollers](https://github.com/kurtismullins/microcontroller-experiments). I'd like to learn more about HPC too.
+Indie game development is how I got into this. My early Linux days were an old Red Hat CD from a local computer store in Ohio, and a Slackware CD that a random stranger mailed to me.
 
-<br clear="all"><br>
+Now I'm getting back into computer science and [building languages](https://github.com/kurtismullins/crafting-interpreters). I can never decide if I'm a Lisp person, a C person or a whatever-has-the-coolest-type-system person. I can't stick with Emacs or Vim either.
 
-<a href="https://www.kurtismullins.com/interests/"><img align="left" width="32%" src="assets/home.png" alt="Weathered red barn doors"></a>
-
-### Home
-
-I'm rebuilding my house while living in it. It has solar. Rainwater, more food and garden sensors are next. I also run a homelab, with a lot of help from AI.
+I'm into [electronics](https://github.com/kurtismullins/microcontroller-experiments) too, but only enough to build sensors and other cool little maker things.
 
 <br clear="all"><br>
 
-<a href="https://www.kurtismullins.com/photos/"><img align="right" width="32%" src="assets/camera.png" alt="Dried flower stalks dusted with snow"></a>
+<a href="https://www.kurtismullins.com/interests/"><img align="left" width="36%" src="assets/home.png" alt="Weathered red barn doors"></a>
+
+### Homestead
+
+I'm rebuilding my house while living in it. It has solar. I want to harvest rainwater, grow more food and put sensors in the garden.
+
+There's a homelab too. I run it with a lot of help from AI.
+
+<br clear="all"><br>
+
+<a href="https://www.kurtismullins.com/photos/"><img align="right" width="36%" src="assets/camera.png" alt="Dried flower stalks dusted with snow"></a>
 
 ### Play
 
-Brazilian jiu-jitsu (purple belt since 2021, No Gi since 2014) and [photography](https://www.kurtismullins.com/photos/). The pictures here are mine.
+BJJ (purple belt since 2021, No Gi since 2014), [photography](https://www.kurtismullins.com/photos/), hiking, camping, traveling and video games. My game backlog is so big I'll probably never finish it.
 
 <br clear="all"><br>
 
 ### Community
 
-I used to post a lot on [django-users](https://www.mail-archive.com/search?l=django-users%40googlegroups.com&q=from%3A%22Kurtis+Mullins%22) and ask and answer questions on [Stack Overflow](https://stackoverflow.com/users/485900/kurtis). I want to do more of that again.
+In the olden days it was IRC, forums, [django-users](https://www.mail-archive.com/search?l=django-users%40googlegroups.com&q=from%3A%22Kurtis+Mullins%22) and [Stack Overflow](https://stackoverflow.com/users/485900/kurtis). Now it's random Slack and Discord communities, and I'm still looking for my people.
+
+Unfortunately I'm terrible at keeping up unless I get a notification, and they're all turned off on my phone.
 
 [Website](https://www.kurtismullins.com) · [Mastodon](https://mastodon.social/@treefifty) · [Instagram](https://instagram.com/theotherkurtis) · [LinkedIn](https://linkedin.com/in/kurtismullins) · [Email](mailto:hello@kurtismullins.com)
+
+<sub>Some open source from past jobs: [Quay](https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), [Quay Operator](https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), [SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged)</sub>
