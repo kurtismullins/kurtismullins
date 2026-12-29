@@ -54,5 +54,3 @@ I'm looking for freelance work and projects. If you have something in mind, [sen
 I'd also like to help out on open source projects. If yours could use a hand and it's close to anything on this page, please let me know!
 
 [Website](https://www.kurtismullins.com) · [Mastodon](https://mastodon.social/@treefifty) · [Instagram](https://instagram.com/theotherkurtis) · [LinkedIn](https://linkedin.com/in/kurtismullins) · [Email](mailto:hello@kurtismullins.com)
-
-<sub>Some open source from past jobs: [Quay](https://github.com/quay/quay/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), [Quay Operator](https://github.com/quay/quay-operator/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged), [SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB/pulls?q=is%3Apr+author%3Akurtismullins+is%3Amerged)</sub>
