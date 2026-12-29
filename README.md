@@ -30,6 +30,48 @@
   </tr>
 </table>
 
+<h2 align="center">What I know, and what I'm figuring out</h2>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Done it for a living</h3>
+      <sub>Paid work, over many years</sub>
+      <ul>
+        <li>Python backends and APIs</li>
+        <li>Go services</li>
+        <li>Containers and Kubernetes, including bare metal</li>
+        <li>Distributed job and workflow systems</li>
+        <li>PostgreSQL, CI/CD, monitoring</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Hands dirty</h3>
+      <sub>Doing it, still learning</sub>
+      <ul>
+        <li>Rust</li>
+        <li>Rebuilding my house while living in it</li>
+        <li>Living with solar</li>
+        <li>A homelab and home automation. AI does much of the typing; I bring the ideas and make the calls</li>
+        <li>Microcontrollers and small game experiments</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Want to learn</h3>
+      <sub>Curious, not claiming anything</sub>
+      <ul>
+        <li>Building programming languages. I started <em>Crafting Interpreters</em></li>
+        <li>C, operating systems and low-level work</li>
+        <li>HPC. I've worked near it, never deep in it</li>
+        <li>Rainwater harvesting and growing more food</li>
+        <li>Garden sensors, LoRa and radio</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><em>I have a dream of software small enough to fit in my head.</em></p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
