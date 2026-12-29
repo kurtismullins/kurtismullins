@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Kurtis Mullins. Backend engineer and lifelong tinkerer in Maine. A small cabin among pine trees." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="A light bulb hanging from a wire in winter, with snow on its socket. My photo, dithered to six colors." src="assets/banner-light.png" width="100%">
 </picture>
 
 Hi! I tinker with more things than I'll ever finish. When I'm not writing backend code, you might find me:
